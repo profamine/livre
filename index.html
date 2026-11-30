@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كتابان في الإدارة التربوية | أمين أمهان</title>
+<meta name="description" content="«الإدارة التربوية: من النظرية إلى الممارسة» و«الذكاء الاصطناعي في الإدارة التربوية: دليل عملي للمدير»، كتابان لأمين أمهان موجّهان إلى مديري المؤسسات التعليمية وأطر الإدارة التربوية.">
+<meta property="og:title" content="كتابان لكل مدير مؤسسة تعليمية">
+<meta property="og:description" content="أسس الإدارة التربوية، وأدوات الذكاء الاصطناعي في العمل اليومي. تأليف: أمين أمهان. قريبًا.">
+<meta property="og:image" content="https://profamine.github.io/livre/img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_MA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1316; --bg2:#11201f; --panel:#152624; --line:rgba(242,193,78,.22);
+  --gold:#F2C14E; --pale:#CAE9FF; --text:#e9eef0; --muted:#a9b8bd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.9 "Noto Naskh Arabic",serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.nav,.btn,.tag,.label{font-family:Cairo,sans-serif}
+a{color:var(--gold)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:10;background:rgba(15,19,22,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:800;color:var(--gold);text-decoration:none;font-size:18px;white-space:nowrap}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--text);text-decoration:none;font-size:15px;opacity:.85}
+.nav ul a:hover{color:var(--gold);opacity:1}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 80px;
+  background:radial-gradient(ellipse at 50% 70%,rgba(40,120,120,.35),transparent 60%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 55%,#0f2a2b 100%)}
+.hero::before,.hero::after{content:"";position:absolute;top:0;bottom:0;width:46px;background:url(img/zellige.jpg) 0 0/46px auto repeat-y;opacity:.9}
+.hero::before{right:0}
+.hero::after{left:0;transform:scaleX(-1)}
+.hero .wrap{text-align:center;position:relative}
+.label{color:var(--pale);font-size:16px;letter-spacing:.02em}
+.hero h1{color:var(--gold);font-weight:800;font-size:clamp(32px,6vw,60px);line-height:1.25;margin:10px 0 12px;text-shadow:0 0 30px rgba(0,0,0,.6)}
+.hero .lead{font-family:Cairo,sans-serif;font-weight:600;font-size:clamp(17px,2.4vw,22px);color:#fff;margin:0 auto 44px;max-width:720px;line-height:1.6}
+.covers{display:flex;justify-content:center;gap:clamp(20px,5vw,64px);flex-wrap:wrap}
+.cover{width:min(300px,42vw);text-decoration:none;transition:transform .25s}
+.cover:hover{transform:translateY(-6px)}
+.cover img{border-radius:3px 6px 6px 3px;box-shadow:0 18px 40px rgba(0,0,0,.75),0 0 0 1px rgba(242,193,78,.35)}
+.cover span{display:block;margin-top:14px;font-family:Cairo,sans-serif;font-weight:700;color:var(--gold);font-size:clamp(14px,2vw,17px);line-height:1.5}
+.soon{display:inline-block;margin-top:44px;font-family:Cairo,sans-serif;font-weight:800;font-size:26px;color:var(--gold);border:1px solid var(--line);padding:6px 34px;border-radius:40px}
+.byline{margin-top:14px;color:#fff;font-family:Cairo,sans-serif;font-weight:700}
+.byline small{display:block;font:400 13px "Noto Naskh Arabic",serif;letter-spacing:.08em;color:var(--pale);direction:ltr}
+
+/* book sections */
+section{padding:84px 0}
+section.alt{background:linear-gradient(180deg,#0f1a1b,#0f1316)}
+.book{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:start}
+.book .pic img{border-radius:3px 6px 6px 3px;box-shadow:0 14px 34px rgba(0,0,0,.7),0 0 0 1px rgba(242,193,78,.3)}
+.tag{display:inline-block;color:var(--bg);background:var(--gold);font-weight:700;font-size:13px;padding:2px 14px;border-radius:20px}
+h2{font-weight:800;color:var(--gold);font-size:clamp(26px,3.6vw,38px);line-height:1.35;margin:12px 0 4px}
+.sub{font-family:Cairo,sans-serif;font-weight:600;color:#fff;font-size:20px;margin:0 0 22px}
+p{margin:0 0 16px}
+.muted{color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.fact b{display:block;font-family:Cairo,sans-serif;color:var(--gold);font-size:24px;line-height:1.3}
+.fact span{font-size:15px;color:var(--pale);line-height:1.6}
+h3{font-weight:700;color:#fff;font-size:20px;margin:30px 0 12px}
+.parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.parts li{border-right:3px solid var(--gold);background:rgba(255,255,255,.03);padding:10px 14px;border-radius:4px;font-size:16px;line-height:1.6}
+.parts li em{font-style:normal;font-family:Cairo,sans-serif;font-weight:700;color:var(--gold);display:block;font-size:13px}
+.audience{margin-top:26px;padding:18px 20px;border:1px dashed var(--line);border-radius:10px;font-size:16px;color:var(--pale)}
+
+/* toolkits */
+.center{text-align:center}
+.kits{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:40px}
+.kit{display:flex;gap:22px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.kit img{width:130px;flex:none;border-radius:3px;box-shadow:0 8px 20px rgba(0,0,0,.6)}
+.kit h3{margin:0 0 6px;color:var(--gold)}
+.kit p{margin:0;font-size:16px;color:var(--muted)}
+
+/* author */
+.author{max-width:780px;margin:0 auto;text-align:center}
+.author p{font-size:18px}
+
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:14px;font-family:Cairo,sans-serif}
+
+@media (max-width:860px){
+  .nav ul{display:none}
+  .book{grid-template-columns:1fr;gap:30px}
+  .book .pic{max-width:260px;margin:0 auto}
+  .facts{grid-template-columns:1fr}
+  .parts{grid-template-columns:1fr}
+  .kits{grid-template-columns:1fr}
+  .hero::before,.hero::after{width:18px;background-size:18px auto}
+  section{padding:60px 0}
+}
+@media (max-width:480px){
+  .kit{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top">أمين أمهان</a>
+  <ul>
+    <li><a href="#book1">الإدارة التربوية</a></li>
+    <li><a href="#book2">الذكاء الاصطناعي</a></li>
+    <li><a href="#toolkits">حقائب الأدوات</a></li>
+    <li><a href="#author">المؤلف</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="label">إصداران جديدان في الإدارة التربوية</div>
+  <h1>كتابان لكل مدير مؤسسة تعليمية</h1>
+  <p class="lead">أسس الإدارة التربوية، وأدوات الذكاء الاصطناعي في العمل اليومي</p>
+  <div class="covers">
+    <a class="cover" href="#book1"><img src="img/book1.jpg" width="700" height="988" alt="غلاف كتاب الإدارة التربوية: من النظرية إلى الممارسة"><span>الإدارة التربوية<br>من النظرية إلى الممارسة</span></a>
+    <a class="cover" href="#book2"><img src="img/book2.jpg" width="700" height="988" alt="غلاف كتاب الذكاء الاصطناعي في الإدارة التربوية: دليل عملي للمدير"><span>الذكاء الاصطناعي في الإدارة التربوية<br>دليل عملي للمدير</span></a>
+  </div>
+  <div class="soon">قريبًا</div>
+  <div class="byline">تأليف: أمين أمهان<small>Amine AMAHAN</small></div>
+</div></header>
+
+<section id="book1"><div class="wrap book">
+  <div class="pic"><img src="img/book1.jpg" width="700" height="988" alt="غلاف الكتاب الأول" loading="lazy"></div>
+  <div>
+    <span class="tag">الكتاب الأول</span>
+    <h2>الإدارة التربوية</h2>
+    <p class="sub">من النظرية إلى الممارسة</p>
+    <p>يقدّم هذا الكتاب مدخلًا متكاملًا إلى الإدارة التربوية، يربط النظريات الكبرى في الإدارة والقيادة بواقع المؤسسة التعليمية المغربية وتشريعاتها وأوراش إصلاحها.</p>
+    <p>ويتبع كل فصل بنية ثابتة تيسّر القراءة والتدريس: أهداف، فعرض مدعوم بالجداول والرسوم، فتطبيقات في المؤسسة، فدراسة حالة من الواقع، فأسئلة للمراجعة وقراءات للتوسع.</p>
+    <div class="facts">
+      <div class="fact"><b>16 فصلًا</b><span>في أربعة أبواب</span></div>
+      <div class="fact"><b>دراسات حالة</b><span>من واقع المؤسسة المغربية</span></div>
+      <div class="fact"><b>حقيبة أدوات</b><span>للمدير، ومسرد للمصطلحات</span></div>
+    </div>
+    <h3>أبواب الكتاب</h3>
+    <ul class="parts">
+      <li><em>الباب الأول</em>الأسس المفاهيمية والنظرية</li>
+      <li><em>الباب الثاني</em>الوظائف الإدارية داخل المؤسسة</li>
+      <li><em>الباب الثالث</em>القيادة وتدبير الموارد</li>
+      <li><em>الباب الرابع</em>القضايا والتحديات المعاصرة</li>
+    </ul>
+    <div class="audience">موجّه إلى المديرين وأطر الإدارة التربوية والمفتشين، وإلى المتدربين في مسلك الإدارة التربوية بالمراكز الجهوية لمهن التربية والتكوين والمترشحين لمباراته، وإلى طلبة علوم التربية والباحثين.</div>
+  </div>
+</div></section>
+
+<section id="book2" class="alt"><div class="wrap book">
+  <div class="pic"><img src="img/book2.jpg" width="700" height="988" alt="غلاف الكتاب الثاني" loading="lazy"></div>
+  <div>
+    <span class="tag">الكتاب الثاني</span>
+    <h2>الذكاء الاصطناعي في الإدارة التربوية</h2>
+    <p class="sub">دليل عملي للمدير</p>
+    <p>يقضي مدير المؤسسة التعليمية جزءًا كبيرًا من يومه في مهام تتكرر: مراسلة، ومحضر، وتقرير، وجدول، وإعلان للآباء. وهذه المهام بالذات هي ما تحسنه أدوات الذكاء الاصطناعي.</p>
+    <p>ويقترح هذا الكتاب استعمالًا واعيًا ومنظمًا لها، يعرف فيه المدير ما يطلبه من الأداة، وكيف يراجع ما تقدمه، وما الذي لا يجوز أن يُسلَّم لها أبدًا، في احترام للقانون رقم 09.08 المتعلق بحماية المعطيات الشخصية.</p>
+    <div class="facts">
+      <div class="fact"><b>15 فصلًا</b><span>وتطبيقات خطوة بخطوة</span></div>
+      <div class="fact"><b>100 طلب</b><span>جاهز للاستعمال</span></div>
+      <div class="fact"><b>ميثاق المؤسسة</b><span>نموذج جاهز وحقيبة رقمية</span></div>
+    </div>
+    <h3>أبواب الكتاب</h3>
+    <ul class="parts">
+      <li><em>الباب الأول</em>الأسس والأخلاقيات</li>
+      <li><em>الباب الثاني</em>التخطيط والقيادة</li>
+      <li><em>الباب الثالث</em>التدبير اليومي</li>
+      <li><em>الباب الرابع</em>التعلمات وقيادة التحول الرقمي</li>
+    </ul>
+    <div class="audience">موجّه إلى مديرات ومديري المؤسسات التعليمية بالأسلاك الثلاثة وأطر الإدارة التربوية، وإلى المتدربين في مسلك الإدارة التربوية والمترشحين لمباراته، وإلى المفتشين والمكونين. ولا يفترض أي معرفة تقنية مسبقة.</div>
+  </div>
+</div></section>
+
+<section id="toolkits"><div class="wrap">
+  <div class="center">
+    <span class="tag">مع كل كتاب</span>
+    <h2>حقيبة أدوات ونماذج جاهزة</h2>
+    <p class="muted">نماذج قابلة للطباعة والتعديل، تجمع الأدوات العملية الواردة في فصول الكتابين.</p>
+  </div>
+  <div class="kits">
+    <div class="kit"><img src="img/toolkit1.jpg" width="420" height="594" alt="غلاف حقيبة أدوات المدير" loading="lazy">
+      <div><h3>حقيبة أدوات المدير</h3><p>ملحق كتاب «الإدارة التربوية: من النظرية إلى الممارسة». كل أداة في صفحة مستقلة، مع موضعها في الكتاب ومتى تُستعمل ومن يستعملها.</p></div></div>
+    <div class="kit"><img src="img/toolkit2.jpg" width="420" height="594" alt="غلاف حقيبة المدير الرقمية" loading="lazy">
+      <div><h3>حقيبة المدير الرقمية</h3><p>ملحق كتاب «الذكاء الاصطناعي في الإدارة التربوية». أدوات ونماذج جاهزة للطباعة والتعديل، ترافق تطبيقات الكتاب في العمل اليومي للمؤسسة.</p></div></div>
+  </div>
+</div></section>
+
+<section id="author" class="alt"><div class="wrap author">
+  <span class="tag">المؤلف</span>
+  <h2>أمين أمهان</h2>
+  <p>مدير مدرسة ابتدائية بإقليم الحوز. راكم عشرين سنة من العمل في التعليم، أستاذًا ثم مديرًا. خريج المركز الجهوي لمهن التربية والتكوين في مسلك الإدارة التربوية، وحاصل على الماستر في علوم الأرض التطبيقية (الجيوفيزياء) من كلية العلوم بالرباط، جامعة محمد الخامس. يهتم بتوظيف الذكاء الاصطناعي والتطبيقات الرقمية في التعليم، وله مقالات في هذا المجال.</p>
+</div></section>
+
+<footer><div class="wrap">© أمين أمهان — جميع الحقوق محفوظة. الكتابان قيد الإصدار.</div></footer>
+
+</body>
+</html>
